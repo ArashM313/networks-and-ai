@@ -1,0 +1,12 @@
+# منابع و حدود اعتبار • قسمت دوم
+
+- [RFC 20، بخش ۲](https://www.rfc-editor.org/rfc/rfc20.html) برای جدول اَسکی و قراردادن کد ۷ بیتی در بایت. [RFC 3629، بخش ۳](https://www.rfc-editor.org/rfc/rfc3629.html#section-3) برای UTF-8. نمونهٔ «ب» در UTF-8 دو بایت با نمایش شانزده‌شانزدهی D8 A8 دارد.
+- [NIST، پیشوندهای دودویی و ده‌دهی](https://physics.nist.gov/cuu/Units/binary.html) برای یک بایت برابر هشت بیت، MB و MiB. در تمام محاسبات این فیلم از پیشوندهای ده‌دهی استفاده می‌شود.
+- [درس مخابرات دیجیتال MIT، برنامهٔ درس](https://ocw.mit.edu/courses/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/pages/calendar/) و [جلسهٔ نویز](https://ocw.mit.edu/courses/6-02-introduction-to-eecs-ii-digital-communication-systems-fall-2012/resources/lecture-8-noise/) برای بیت، بازسازی سیگنال و خطا. مدل چهار سطحی فرض می‌کند هر نماد دو بیت کدشده حمل می‌کند. دو هزار بیت بر ثانیه نرخ خام فرضی است.
+- [گروه استاندارد IEEE 802.3](https://www.ieee802.org/3/) برای اترنت و رسانه‌ها. [یادداشت فنی Texas Instruments](https://www.ti.com/lit/an/snla107a/snla107a.pdf) برای انتقال تفاضلی و اثر نویز مشترک. مقادیر ولتاژ در انیمیشن فرضی‌اند.
+- [انجمن فیبر نوری، ساختمان فیبر](https://thefoa.org/tech/ref/basic/fiber.html) و [اثر خم](https://www.thefoa.org/tech/ref/fiber/BIfiber.html). شکل مسیر نور و اندازهٔ قطعات شماتیک است.
+- [گروه استاندارد IEEE 802.11](https://www.ieee802.org/11/) و [راهنمای سیسکو دربارهٔ انتشار چندمسیری](https://www.cisco.com/c/en/us/support/docs/wireless-mobility/wireless-lan-wlan/27147-multipath.html). تأیید و ارسال مجدد به نوع قاب و روش ارسال بستگی دارد. نمایش یک مسیر ساده جایگزین بررسی فیزیکی گیرنده نیست.
+- [RFC 5136](https://www.rfc-editor.org/rfc/rfc5136) برای ظرفیت لینک و مسیر. [RFC 1242، بخش ۳](https://www.rfc-editor.org/rfc/rfc1242.html#section-3) برای تفکیک مفاهیم سنجش کارایی. زمان ارسال ایده‌آل از تقسیم بیت‌ها بر نرخ بیت حاصل می‌شود. فاصله، زمان انتشار، صف، پردازش و بازفرستادن در این زمان لحاظ نشده‌اند.
+- [مستندات پایتون، محاسبات بیتی و بایت‌ها](https://docs.python.org/3/library/stdtypes.html#bitwise-operations-on-integer-types)، [اندازهٔ فایل](https://docs.python.org/3/library/pathlib.html#pathlib.Path.stat)، [راه‌اندازی پایتون در ویندوز](https://docs.python.org/3/using/windows.html) و [لینوکس](https://docs.python.org/3/using/unix.html).
+- شواهد تجربی در lab/evidence به هر دو اجرای پایتون مربوط‌اند. فایل واقعی روی دیسک ساخته و خوانده شد. نمودارها از اعداد فرضی ۵، ۲۰ و ۱۰۰ مگابیت در ثانیه ساخته شدند. این آزمایش نه سنجش عملکرد دیسک است و نه آزمایش سرعت شبکه.
+

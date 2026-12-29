@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="455" viewBox="0 0 1000 455">
+<rect width="1000" height="455" fill="#060c16"/>
+<g fill="#ebf9f9" font-family="monospace" font-size="28">
+<text x="50" y="65">Ideal transfer time | 25,000,000 bytes</text>
+<text x="48" y="142">5 Mbps</text>
+<rect x="230" y="109" rx="5" width="570.0" height="48" fill="#2ce3f4"/>
+<text x="817.0" y="142" fill="#ffa43a">40 s</text>
+<text x="48" y="233">20 Mbps</text>
+<rect x="230" y="200" rx="5" width="142.5" height="48" fill="#2ce3f4"/>
+<text x="389.5" y="233" fill="#ffa43a">10 s</text>
+<text x="48" y="324">100 Mbps</text>
+<rect x="230" y="291" rx="5" width="28.5" height="48" fill="#2ce3f4"/>
+<text x="275.5" y="324" fill="#ffa43a">2 s</text>
+<text x="48" y="415" font-size="20">Same file | No overhead, losses or compression | Not a benchmark</text></g></svg>

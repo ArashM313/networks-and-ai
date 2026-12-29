@@ -1,0 +1,8 @@
+Read:    A  01000001  65
+Flipped: C  01000011  67
+File: 25000000 bytes = 200000000 bits
+Ideal links (calculation only)
+5 Mbps -> 40 s
+20 Mbps -> 10 s
+100 Mbps -> 2 s
+Folder: E02-ohd7w0n0
