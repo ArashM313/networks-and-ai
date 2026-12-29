@@ -1,0 +1,6 @@
+127.0.0.1 - - [26/Dec/2026 10:30:29] "GET /index.html HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 10:30:29] code 404, message File not found
+127.0.0.1 - - [26/Dec/2026 10:30:29] "GET /missing.html HTTP/1.1" 404 -
+127.0.0.1 - - [26/Dec/2026 10:30:29] "GET /missing.html HTTP/1.1" 200 -
+127.0.0.1 - - [26/Dec/2026 10:30:29] "GET / HTTP/1.1" 200 -
+

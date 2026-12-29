@@ -1,0 +1,20 @@
+GET /index.html HTTP/1.1
+HTTP/1.0 200 OK
+Content-Type: text/html
+Content-Length: 89
+
+GET /missing.html HTTP/1.1
+HTTP/1.0 404 File not found
+Content-Type: text/html;charset=utf-8
+Content-Length: 335
+
+GET /missing.html HTTP/1.1
+HTTP/1.0 200 OK
+Content-Type: text/html
+Content-Length: 89
+
+GET / HTTP/1.1
+HTTP/1.0 200 OK
+Content-Type: text/html
+Content-Length: 89
+

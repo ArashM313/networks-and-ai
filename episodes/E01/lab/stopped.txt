@@ -1,0 +1,2 @@
+GET /missing.html on 127.0.0.1:8000 after shutdown
+ConnectionRefusedError [Errno 111] Connection refused
